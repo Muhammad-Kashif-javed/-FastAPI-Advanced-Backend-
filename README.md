@@ -3,7 +3,7 @@
 
 # 🚀 The Last Code
 
-<img src="assets/the-last-code.png" width="100%" alt="The Last Code Banner"/>
+<img src="assets/image.png" width="100%" alt="The Last Code Banner"/>
 
 ### Build | Learn | Teach | Solve
 
