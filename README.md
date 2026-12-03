@@ -1,13 +1,5 @@
 
-<div align="center">
-
-# 🚀 The Last Code
-
-<img src="assets/image.png" width="100%" alt="The Last Code Banner"/>
-
-### Build | Learn | Teach | Solve
-
-**Keep Building. Keep Learning.**
+<img src="./image.png" width="100%" alt="The Last Code Banner"/>
 
 </div>
 
@@ -49,23 +41,7 @@ In this part, you will learn how to build a complete backend API with database i
 | Code Folders | `M01` – `M14` |
 | Skill Level | Beginner to Advanced |
 
----
-
 ## 🗺️ Learning Roadmap
-
-| Stage | Topics | 
-|---|---|---|
-| 🌐 Foundations | Introduction to APIs, FastAPI, Environment Setup |
-| 🧩 Core API Skills | Type Hints, Path Parameters, Query Parameters, CRUD | 
-| ✅ Data Validation | Pydantic Models and Schemas |
-| 🗄️ Databases | SQL, SQLAlchemy, SQLModel, Database Integration | 
-| ⚡ Async & Cloud DB | Async IO, PostgreSQL, Supabase |
-| 🏗️ Architecture | API Routers | 10.1 |
-| 🔐 Security | Registration, OAuth2, JWT, Redis Logout |
-
----
-
-## 📚 Course Curriculum
 
 <p align="center">
 
@@ -207,40 +183,6 @@ Once your FastAPI application is running, explore the API documentation:
 7. Focus on authentication and security.
 8. Build confidence through practical implementation.
 
----
-
-## 🏁 Part 1 Completion
-
-
-<div align="center">
-
-# 🚀 The Last Code
-
-### Build | Learn | Teach | Solve
-
-<img src="assets/the-last-code-intro.gif" width="100%" alt="The Last Code Animated Intro"/>
-
-**A place to build ideas, explore technology, and solve real-world problems.**
-
-</div>
-
----
-
-## 💡 About The Last Code
-
-The Last Code is a technology and learning initiative focused on programming, software development, AI, and innovation.
-
-Our goal is to build, learn, teach, and solve problems through practical projects and collaborative learning.
-
-## 🎯 What We Do
-
-- 💻 Programming & Software Development
-- 🤖 Artificial Intelligence & Machine Learning
-- 🧠 Problem Solving & DSA
-- ⚡ Backend & API Development
-- 🚀 Agentic AI & Automation
-- 🎓 Technical Learning & Workshops
-
 ## 🛠️ Technologies
 
 <p align="center">
@@ -251,24 +193,8 @@ Our goal is to build, learn, teach, and solve problems through practical project
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
-## 🌟 Our Philosophy
 
-> Build something meaningful.  
-> Learn something new.  
-> Teach what you know.  
-> Solve problems that matter.
 
----
-
-<div align="center">
-
-### THE LAST CODE
-
-**Build | Learn | Teach | Solve**
-
-*Keep Building. Keep Learning.*
-
-</div>
 
 ⭐ If you find this repository useful, consider giving it a star!
 
