@@ -55,9 +55,9 @@ In this part, you will learn how to build a complete backend API with database i
 
 | # | Module | Level |
 |---|---|---|
-| 01 | Introduction to APIs and FastAPI | 🟢 Beginner |
-| 02 | Environment Setup | 🟢 Beginner |
-| 03 | Type Hints & Path Parameters | 🟢 Beginner |
+| M01| Introduction  | 🟢 Beginner |
+|    | First API     | 🟢 Beginner |
+|    | Type Hints & Path Parameters | 🟢 Beginner |
 | 04 | Query Parameters | 🟢 Beginner |
 | 05 | Build a CRUD API | 🟡 Intermediate |
 | 06 | Pydantic for Data Validation | 🟡 Intermediate |
