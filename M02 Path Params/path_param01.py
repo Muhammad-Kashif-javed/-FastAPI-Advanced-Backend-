@@ -29,10 +29,10 @@ def get_shippent(id:int)->dict[str, int|str|float]:
 
 from typing import Any
 @app.get("/shipment/{id}")  
-def get_shippent(id:int)->dict[str, Any]:   # to avoid so mess we write Any and import iit from typing
+def get_shippent(id:int)->dict[str, Any]:   # to avoid so mess we write Any and import it from typing
     return {"id": id,        
         "weight": 1.2,
         "content": "woodtable", 
         "status":"shipped"}
 
-
+# we also consider ordering when we creat end points
