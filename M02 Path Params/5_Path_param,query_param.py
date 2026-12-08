@@ -41,3 +41,4 @@ def get_product_field(field: str, id: int) -> dict[str, Any]:
 
 # we use get method client req server and server return data 
 #get use  for readibg existing data
+
